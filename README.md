@@ -16,7 +16,7 @@ Ping Command adds a `/ping` command to your server that shows a player's ping. I
 | `pingcommand.reload` | Allows use of /pingreload | Operators only |
 
 ## **Minecraft Version And Server Software**
-This plugin was built for all Minecraft versions between 26.4 and 1.16.5 running on Bukkit, Spigot, Paper and Purpur. It may or may not work on other server softwares or versions. It should work on forks of Paper such as Purpur and Pufferfish, though it has not been tested on them.
+This plugin was built for all Minecraft versions between 26.4.1 and 1.16.5 running on Bukkit, Spigot, Paper and Purpur. It may or may not work on other server softwares or versions. It should work on forks of Paper such as Purpur and Pufferfish, though it has not been tested on them.
 
 ## **Optional Plugins**
 - LuckPerms: https://modrinth.com/plugin/luckperms
